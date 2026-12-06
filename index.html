@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Cat Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                🐱 <span>AI Cat</span>
+            </div>
+
+            <button class="new-chat" onclick="newChat()">
+                + New Chat
+            </button>
+
+            <h3>AI Models</h3>
+
+            <select id="modelSelect">
+                <option value="groq">Groq AI</option>
+                <option value="gemini">Google Gemini</option>
+            </select>
+
+            <div class="sidebar-footer">
+                <p>🐾 AI Cat Assistant</p>
+                <small>Your friendly AI companion</small>
+            </div>
+        </aside>
+
+        <main class="chat-section">
+
+            <header>
+                <div>
+                    <h2>🐱 AI Cat Assistant</h2>
+                    <p>Your intelligent AI companion</p>
+                </div>
+
+                <span class="status">● Online</span>
+            </header>
+
+            <div class="chat-content" id="chatContent">
+
+                <div class="welcome">
+                    <div class="cat-icon">🐱</div>
+
+                    <h1>Meow! Welcome to AI Cat</h1>
+
+                    <p>
+                        I'm your AI assistant. Ask me anything!
+                    </p>
+
+                    <div class="suggestions">
+                        <button onclick="suggestMessage('Tell me about cats')">
+                            🐈 Tell me about cats
+                        </button>
+
+                        <button onclick="suggestMessage('Help me learn Java')">
+                            💻 Help me learn Java
+                        </button>
+
+                        <button onclick="suggestMessage('Write a story')">
+                            📖 Write a story
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="input-area">
+
+                <div class="input-box">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask AI Cat anything..."
+                        onkeydown="handleEnter(event)"
+                    >
+
+                    <button onclick="sendMessage()" id="sendBtn">
+                        ➤
+                    </button>
+
+                </div>
+
+                <p>AI Cat can make mistakes. Check important information.</p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
